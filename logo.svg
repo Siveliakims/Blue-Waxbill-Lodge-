@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" role="img" aria-labelledby="title desc">
+<title id="title">Blue Waxbill Lodge</title>
+<desc id="desc">Three blue and brown waxbill birds above the Blue Waxbill Lodge wordmark.</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16c9ee"/><stop offset="1" stop-color="#009fc8"/></linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4b58a"/><stop offset="1" stop-color="#9a704b"/></linearGradient>
+</defs>
+<g stroke="#234e50" stroke-width="5" stroke-linejoin="round">
+  <g transform="translate(70 5) scale(.72)">
+    <path d="M250 168 Q390 130 540 180 L660 222 Q520 220 390 205Z" fill="url(#blue)"/>
+    <ellipse cx="300" cy="150" rx="142" ry="83" fill="url(#blue)"/>
+    <path d="M190 110 Q260 32 370 70 Q440 92 447 150 Q360 170 265 175Z" fill="url(#wing)"/>
+    <circle cx="174" cy="90" r="65" fill="url(#wing)"/>
+    <path d="M130 83 Q168 38 224 72 Q248 94 235 143 Q185 166 139 130Z" fill="url(#blue)" stroke="none"/>
+    <path d="M113 89 L55 69 L91 115Z" fill="#13bde1"/>
+    <circle cx="164" cy="83" r="12" fill="#182b30" stroke="#fff" stroke-width="4"/>
+  </g>
+  <g transform="translate(190 75) scale(.62)">
+    <path d="M250 168 Q390 130 540 180 L660 222 Q520 220 390 205Z" fill="url(#blue)"/>
+    <ellipse cx="300" cy="150" rx="142" ry="83" fill="url(#blue)"/>
+    <path d="M190 110 Q260 32 370 70 Q440 92 447 150 Q360 170 265 175Z" fill="url(#wing)"/>
+    <circle cx="174" cy="90" r="65" fill="url(#wing)"/>
+    <path d="M130 83 Q168 38 224 72 Q248 94 235 143 Q185 166 139 130Z" fill="url(#blue)" stroke="none"/>
+    <path d="M113 89 L55 69 L91 115Z" fill="#13bde1"/>
+    <circle cx="164" cy="83" r="12" fill="#182b30" stroke="#fff" stroke-width="4"/>
+  </g>
+  <g transform="translate(310 15) scale(.54)">
+    <path d="M250 168 Q390 130 540 180 L660 222 Q520 220 390 205Z" fill="url(#blue)"/>
+    <ellipse cx="300" cy="150" rx="142" ry="83" fill="url(#blue)"/>
+    <path d="M190 110 Q260 32 370 70 Q440 92 447 150 Q360 170 265 175Z" fill="url(#wing)"/>
+    <circle cx="174" cy="90" r="65" fill="url(#wing)"/>
+    <path d="M130 83 Q168 38 224 72 Q248 94 235 143 Q185 166 139 130Z" fill="url(#blue)" stroke="none"/>
+    <path d="M113 89 L55 69 L91 115Z" fill="#13bde1"/>
+    <circle cx="164" cy="83" r="12" fill="#182b30" stroke="#fff" stroke-width="4"/>
+  </g>
+</g>
+<g fill="#08bce5" font-family="Arial, Helvetica, sans-serif" font-weight="800" text-anchor="middle">
+  <text x="360" y="300" font-size="76" letter-spacing="1">BLUE WAXBILL</text>
+  <path d="M68 326 H250 M470 326 H652" stroke="#08bce5" stroke-width="7"/>
+  <text x="360" y="370" font-size="48" letter-spacing="19">LODGE</text>
+</g>
+</svg>
