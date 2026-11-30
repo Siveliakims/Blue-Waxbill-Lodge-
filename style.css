@@ -1516,3 +1516,78 @@ main {
     }
 }
 
+
+
+/* =========================================
+   CONTACT MAP AND RESPONSIVE FINISHING
+========================================= */
+.map-embed {
+    width: 100%;
+    height: 360px;
+    margin-top: 38px;
+    overflow: hidden;
+    border-radius: 6px;
+    background: #e8e5dc;
+    box-shadow: var(--shadow);
+}
+.map-embed iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+.map-directions {
+    display: flex;
+    justify-content: center;
+    margin-top: 22px;
+}
+.contact-card p a {
+    overflow-wrap: anywhere;
+}
+.footer-links a {
+    overflow-wrap: anywhere;
+}
+.brand img {
+    max-width: 100%;
+}
+img {
+    max-width: 100%;
+}
+@media (max-width: 760px) {
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .contact-card {
+        padding: 27px 20px;
+    }
+    .map-embed {
+        height: 300px;
+        margin-top: 28px;
+    }
+    .footer-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+        text-align: center;
+    }
+    .footer-brand img {
+        margin: 0 auto;
+    }
+    .footer-links {
+        align-items: center;
+    }
+    .hero-buttons {
+        flex-wrap: wrap;
+    }
+    .hero-buttons .btn {
+        min-width: min(100%, 220px);
+    }
+}
+@media (max-width: 420px) {
+    .map-embed {
+        height: 250px;
+    }
+    .contact-card p,
+    .contact-card a {
+        overflow-wrap: anywhere;
+    }
+}
