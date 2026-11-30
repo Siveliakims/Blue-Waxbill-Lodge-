@@ -18,6 +18,15 @@ function closeNavigation() {
     menuToggle.setAttribute("aria-expanded", "false");
 }
 
+if (navLinks) {
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeNavigation);
+    });
+}
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") closeNavigation();
+});
+
 if (menuToggle && navLinks) {
     menuToggle.addEventListener("click", () => {
         const isOpen = navLinks.classList.toggle("active");
