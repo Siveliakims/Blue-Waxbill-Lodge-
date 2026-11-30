@@ -1659,3 +1659,145 @@ img {
  .highlight-card h3{font-size:12px}
 }
 @media(max-width:380px){.brand{width:150px}.brand img{width:148px}.hero-buttons .btn{min-width:0;width:100%}}
+
+
+/* =========================================
+   BLUE WAXBILL LIGHT-BLUE BRAND SYSTEM
+   Keeps the safari greens and warm neutrals,
+   while carrying the bird's blue throughout.
+========================================= */
+:root {
+    --blue: #0789c9;
+    --blue-light: #19b9e8;
+    --gold: #12b8e8;
+    --gold-light: #8edff5;
+}
+
+/* Section labels, links and decorative details */
+.section-label,
+.section-heading .section-label,
+.text-link,
+.contact-card > span,
+.package-bottom,
+.footer-links a:hover,
+.footer-bottom a,
+.booking-points li::marker {
+    color: var(--blue-light);
+}
+.section-heading h2 span,
+.welcome-content h2 span,
+.about-content h2 span,
+.dining-content h2 span,
+.transfer-content h2 span,
+.booking-content h2 span {
+    color: var(--blue);
+}
+.section-heading::after,
+.section-heading h2::after {
+    border-color: var(--blue-light);
+    background-color: var(--blue-light);
+}
+
+/* Buttons and interactive states */
+.btn-primary,
+.form-submit,
+.navigation .nav-booking,
+.navigation .nav-home {
+    background: linear-gradient(135deg, #087fc4, #13b9e8);
+    border-color: #42c9ef;
+}
+.btn-primary:hover,
+.form-submit:hover,
+.navigation .nav-booking:hover,
+.navigation .nav-home:hover {
+    background: linear-gradient(135deg, #066aa8, #079bcf);
+    border-color: #8de5fa;
+}
+.btn-outline:hover,
+.btn-dark:hover {
+    border-color: var(--blue-light);
+    color: var(--blue-light);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid rgba(25,185,232,.55);
+    outline-offset: 3px;
+}
+
+/* Carry the blue through cards and section details */
+.room-card,
+.experience-card,
+.package-card,
+.contact-card {
+    border-color: rgba(18,184,232,.18);
+}
+.room-card:hover,
+.experience-card:hover,
+.package-card:hover,
+.contact-card:hover {
+    border-color: rgba(18,184,232,.55);
+    box-shadow: 0 14px 34px rgba(5,117,164,.12);
+}
+.room-info h3 a,
+.experience-info h3,
+.package-card h3,
+.contact-card h3,
+.booking-content h3 {
+    color: var(--green);
+}
+.room-info .price,
+.package-card .price,
+.highlight-icon,
+.experience-icon {
+    color: var(--blue);
+}
+.gallery-category,
+.gallery-title::after {
+    color: var(--blue-light);
+}
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--blue-light);
+    box-shadow: 0 0 0 3px rgba(25,185,232,.12);
+}
+.service-options input,
+.booking-form input[type="checkbox"] {
+    accent-color: var(--blue);
+}
+.map-directions .btn {
+    border-color: var(--blue-light);
+}
+.footer-links a:hover {
+    color: var(--blue-light);
+}
+
+/* Light-blue accents on pale sections, without blue-washing photos */
+.welcome,
+.about,
+.accommodation,
+.dining,
+.experiences,
+.transfers,
+.packages,
+.gallery,
+.booking,
+.contact {
+    --section-accent: #12b8e8;
+}
+.section-padding .section-label::before,
+.section-padding .section-label::after {
+    background: var(--blue-light);
+}
+@media (max-width: 760px) {
+    .navigation a:hover,
+    .navigation a:focus-visible {
+        color: var(--blue-light);
+    }
+    .menu-toggle:focus-visible {
+        outline-color: var(--blue-light);
+    }
+}
